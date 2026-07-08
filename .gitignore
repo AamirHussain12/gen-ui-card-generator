@@ -1,0 +1,34 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+.venv-backend/
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+
+# Node dependencies / build output (frontend/.gitignore also covers these,
+# kept here too so a root-level `git add` never picks them up by accident)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Local dev tooling config (Claude Code preview launch config, not app config)
+.claude/
+frontend/.claude/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
